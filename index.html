@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Real Sports App - Scores, Stats, Polls &amp; Predictions</title>
+  <meta name="description" content="Live scores, stats, polls, prediction markets and news for every sport on Real.">
+  <meta property="og:site_name" content="Real Sports App">
+  <meta property="og:title" content="Real Sports App - Scores, Stats, Polls &amp; Predictions">
+  <meta property="og:description" content="Real makes sport data accessible, social, and fun.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Cpath d='M17 15h19l-7 12h16l-7 12H27l-5 10H10l7-12H7l7-12h16z' fill='white'/%3E%3C/svg%3E">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      overflow-x: hidden;
+      background: #080808;
+      color: #f5f5f5;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main {
+      width: min(720px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: #fff;
+      display: grid;
+      place-items: center;
+    }
+    .mark svg { width: 29px; fill: #000; }
+    h1 {
+      margin: 0;
+      font-size: clamp(28px, 7vw, 44px);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+    }
+    .intro {
+      max-width: 590px;
+      margin: 16px 0 32px;
+      color: #aeb2b8;
+      font-size: 18px;
+      line-height: 1.55;
+    }
+    h2 {
+      margin: 0 0 12px;
+      color: #777b82;
+      font-size: 12px;
+      line-height: 1;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .sports {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .sports a {
+      min-height: 58px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid #242424;
+      border-radius: 12px;
+      padding: 12px 14px;
+      background: #111;
+      color: #ececec;
+      text-decoration: none;
+      font-weight: 650;
+      transition: background .15s ease, border-color .15s ease, transform .15s ease;
+    }
+    .sports a::after {
+      content: "›";
+      color: #777;
+      font-size: 24px;
+      line-height: 1;
+    }
+    .sports a:hover {
+      background: #171717;
+      border-color: #3a3a3a;
+      transform: translateY(-1px);
+    }
+    @media (max-width: 520px) {
+      main { padding: 32px 0; }
+      .sports { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><path d="M17 15h19l-7 12h16l-7 12H27l-5 10H10l7-12H7l7-12h16z"/></svg>
+      </div>
+      <h1>Real Sports</h1>
+    </div>
+    <p class="intro">Live scores, box scores, player stats, prediction markets and news for every sport.</p>
+    <h2>Sports</h2>
+    <ul class="sports">
+      <li><a href="https://www.realapp.com/nfl">NFL</a></li>
+      <li><a href="https://www.realapp.com/mlb">MLB</a></li>
+      <li><a href="https://www.realapp.com/wnba">WNBA</a></li>
+      <li><a href="https://www.realapp.com/ncaaf">College Football</a></li>
+      <li><a href="https://www.realapp.com/golf">Golf</a></li>
+      <li><a href="https://www.realapp.com/tennis">Tennis</a></li>
+      <li><a href="https://www.realapp.com/soccer">Soccer</a></li>
+      <li><a href="https://www.realapp.com/nba">NBA</a></li>
+      <li><a href="https://www.realapp.com/nhl">NHL</a></li>
+      <li><a href="https://www.realapp.com/ncaam">College Basketball</a></li>
+      <li><a href="https://www.realapp.com/ncaaw">Women's College Basketball</a></li>
+      <li><a href="https://www.realapp.com/ncaabb">College Baseball</a></li>
+    </ul>
+  </main>
+</body>
+</html>
